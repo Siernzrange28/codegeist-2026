@@ -2,7 +2,7 @@
   "name": "now-serving",
   "version": "0.1.0",
   "private": true,
-  "description": "Somebody can't do their job right now, and they're waiting on you.",
+  "description": "Ask Rovo who's waiting on you. See what they need, check your reply and send it without opening the ticket.",
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "node --test test/*.test.js",

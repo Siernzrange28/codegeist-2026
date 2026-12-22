@@ -1,6 +1,6 @@
 # Now Serving
 
-Somebody can't do their job right now, and they're waiting on you.
+Ask Rovo who's waiting on you. See what they need, check your reply and send it without opening the ticket.
 
 ![Now Serving](../pictures/now-serving.png)
 
@@ -10,9 +10,11 @@ Built with Atlassian Forge, Jira, Jira Service Management, Custom UI, Forge stor
 
 ## The problem
 
-Jira tells you about everything. Somebody changed a field. Somebody moved a ticket. Somewhere in there is a person who can't start until you say yes, and it looks exactly like the rest.
+Sam asked if he could have the old laptop for his trainee. His request was sitting in Jira with everything else.
 
-So they wait. You're not ignoring them. You just don't know.
+I asked Rovo who was waiting on me. It found Sam and two other people. I told it what to say. It showed me the ticket number and the exact reply, and nothing went out until I pressed confirm.
+
+That's a test with made-up people, but it's the part I wanted. Jira tells me about everything. Somebody changed a field. Somebody moved a ticket. I wanted to know who couldn't get on with their day until I answered.
 
 ## What it does
 

@@ -12,7 +12,7 @@
     "@forge/llm": "^0",
     "@forge/resolver": "^2"
   },
-  "description": "Customers keep asking for things we don't have. This counts it, and somebody has to answer.",
+  "description": "A customer asked for something we don't carry, and left. No report shows that. This puts their words in Jira and brings an answer back to the person they asked.",
   "license": "UNLICENSED",
   "devDependencies": {
     "@forge/cli": "^16.0.0",

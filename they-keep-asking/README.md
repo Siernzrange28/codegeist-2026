@@ -1,6 +1,6 @@
 # They Keep Asking
 
-Customers keep asking for things we don't have. This counts it, and somebody has to answer.
+A customer asked for something we don't carry, and left. No report shows that. This puts their words in Jira and brings an answer back to the person they asked.
 
 ![They Keep Asking](../pictures/they-keep-asking.png)
 
@@ -40,7 +40,7 @@ If the words already match something on the list, no AI is used. If they don't, 
 
 Each item gets one Jira ticket, created and updated as the signed-in person. The answer is saved, posted as a comment, and moves the ticket. If somebody closes the ticket in Jira without a reason, the app asks for one.
 
-Every request counts as one person. If the same customer comes back and asks again, that's two. The app's own screens don't show who logged what. Jira does: the first person is the ticket's reporter, and everyone else who logged it is a watcher.
+Every request counts as one person. If the same customer comes back and asks again, that's two. The app's own screens don't show who logged what. Jira does: the first person is the ticket's reporter, and the app asks Jira to add everyone else who logged it as a watcher.
 
 The live part is Forge Realtime. All it sends is "something changed". Each page then asks for the list itself, as the person looking at it. There's no server of mine and no API key.
 

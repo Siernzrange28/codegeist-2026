@@ -14,7 +14,7 @@ The same companies send boxes that won't scan, every day. Count them, tell them,
 
 ### [They Keep Asking](they-keep-asking/)
 
-Customers keep asking for things we don't have. This counts it, and somebody has to answer.
+A customer asked for something we don't carry, and left. No report shows that. This puts their words in Jira and brings an answer back to the person they asked.
 
 [![They Keep Asking](pictures/they-keep-asking.png)](https://jira-apps-88691130749.us-central1.run.app/they-keep-asking/)
 
@@ -22,7 +22,7 @@ Customers keep asking for things we don't have. This counts it, and somebody has
 
 ### [Where's My Ticket](wheres-my-ticket/)
 
-You asked IT for something. This tells you who has it, and how long it really takes.
+Your request has waited 31 days. The last 20 like it took 15 days or less. Here's whose turn it is.
 
 [![Where's My Ticket](pictures/wheres-my-ticket.png)](https://jira-apps-88691130749.us-central1.run.app/wheres-my-ticket/)
 
@@ -46,7 +46,7 @@ The VPN goes down. Nine people tell you nine different ways. Answer once.
 
 ### [Now Serving](now-serving/)
 
-Somebody can't do their job right now, and they're waiting on you.
+Ask Rovo who's waiting on you. See what they need, check your reply and send it without opening the ticket.
 
 [![Now Serving](pictures/now-serving.png)](https://jira-apps-88691130749.us-central1.run.app/now-serving/)
 

@@ -16,6 +16,8 @@ I can figure out another way to get to 20. But once I help the customer, who's g
 
 ## What it does
 
+When a bin turns out empty, one button finds the customer another way to 20 inches and gives the next shift a bin to count.
+
 I put the pipe on a tape measure in Jira. The yellow labels tell me what to pull. If the bin is empty, I tap it and press **It's empty**.
 
 In the demo, two 6s, a 4 and a 2½ get me back to 20 inches with three couplings. The price goes from $11.55 to $13.85. I can tell the customer the difference before I pull anything.

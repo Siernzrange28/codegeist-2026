@@ -1,6 +1,6 @@
 # Where's My Ticket
 
-You asked IT for something. This tells you who has it, and how long it really takes.
+Your request has waited 31 days. The last 20 like it took 15 days or less. Here's whose turn it is.
 
 ![Where's My Ticket](../pictures/wheres-my-ticket.png)
 
