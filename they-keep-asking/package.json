@@ -1,0 +1,24 @@
+{
+  "name": "they-keep-asking",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@forge/api": "^8",
+    "@forge/bridge": "^7",
+    "@forge/kvs": "^2",
+    "@forge/llm": "^0",
+    "@forge/resolver": "^2"
+  },
+  "description": "Customers keep asking for things we don't have. This counts it, and somebody has to answer.",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@forge/cli": "^16.0.0",
+    "@forge/manifest": "^13.9.1",
+    "ajv": "^8.20.0",
+    "yaml": "^2.9.1",
+    "@atlaskit/adf-schema": "^56.7.3"
+  }
+}

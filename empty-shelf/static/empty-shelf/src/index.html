@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<title>Empty Shelf</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main>
+  <div class="tabs" role="group" aria-label="View / Vista">
+    <button type="button" id="tabShelf" aria-pressed="true">Shelf</button>
+    <button type="button" id="tabInventory" aria-pressed="false">Inventory</button>
+    <button type="button" class="swap" id="closetTop" hidden>See an IT closet</button>
+  </div>
+  <div class="top">
+<header class="bar">
+  <span class="name" id="eyebrow">Empty Shelf</span>
+  <span class="pill pill-neutral" id="syncModePill">Connecting…</span>
+  <div class="seg" role="group" aria-label="Language / Idioma">
+    <button type="button" id="langEn" aria-pressed="true">EN</button>
+    <button type="button" id="langEs" aria-pressed="false">ES</button>
+  </div>
+</header>
+  <section class="ask" id="askSection">
+    <h1><label for="reqInput" id="reqLabel">How long?</label><span class="pipe-kind" id="pipeKind">1/2" black pipe</span></h1>
+    <div class="dial" id="dial">
+      <button type="button" class="step" id="stepDown" aria-label="1 inch shorter">&minus;</button>
+      <textarea id="reqInput" rows="1" maxlength="400" autocomplete="off" autocapitalize="off" spellcheck="false">20"</textarea>
+      <button type="button" class="step" id="stepUp" aria-label="1 inch longer">+</button>
+    </div>
+    <span id="fitStatusPill" class="pill pill-ok" hidden>Exact fit</span>
+    <p class="req-read" id="reqRead" hidden></p>
+  </section>
+  </div>
+
+  <div id="shelfView">
+  <section class="sync-banner" id="syncBanner" aria-live="polite" hidden></section>
+
+  <section class="answer" aria-live="polite">
+    <div class="stage" id="assemblyStage"></div>
+    <div id="deltaBox" hidden></div>
+  </section>
+
+  <section class="wall" aria-labelledby="tapHint">
+    <h2 class="tap-hint" id="tapHint">Take the yellow ones. Bin empty? Tap it.</h2>
+    <div id="isoShelf"></div>
+  </section>
+
+  <div class="drawers">
+    <details class="more" id="queueDetails">
+      <summary><span id="queueTitle">Count requests</span><span class="pill pill-neutral" id="queueCountPill">0 open</span></summary>
+      <div id="queueBody"></div>
+    </details>
+
+    <details class="more" id="breakdownDetails">
+      <summary><span id="breakdownSummary">Price and math</span></summary>
+      <div id="breakdownBody"></div>
+    </details>
+
+    <details class="more" id="binsDetails">
+      <summary><span id="binsTitle">Bins and stock</span><span class="pill pill-neutral" id="shelfSummaryPill">6/6</span></summary>
+      <p class="demo-note" id="opsHeading">Demo shelf</p>
+      <p class="demo-note" id="demoNote"></p>
+      <div class="iso-legend" id="isoLegend"></div>
+      <div class="bins-grid" id="binsGrid"></div>
+      <form class="add-size" id="addForm" novalidate>
+        <label for="addInput" id="addLabel">Add a nipple length</label>
+        <input id="addInput" type="text" inputmode="decimal" autocomplete="off" placeholder="7-1/2">
+        <button type="submit" class="btn btn-sm" id="addBtn">Add</button>
+        <p class="add-error" id="addError" role="alert" hidden></p>
+      </form>
+      <div class="own-shelf">
+        <label for="shelfInput" id="shelfLabel">Load your own bins</label>
+        <p class="parser-note" id="shelfHelp"></p>
+        <textarea id="shelfInput" rows="6" maxlength="2000" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="10, 3, 4.10, A-01&#10;7-1/2, 4, 3.20, A-02&#10;close, 5, 1.50, A-03"></textarea>
+        <div class="req-btns">
+          <button type="button" class="btn btn-sm btn-info" id="shelfSave">Save</button>
+          <button type="button" class="btn btn-sm" id="closetBtn" disabled>Show the IT closet demo</button>
+          <button type="button" class="btn btn-sm" id="shelfReset" hidden>Back to the demo shelf</button>
+        </div>
+        <p class="shelf-msg" id="shelfMsg" role="alert" hidden></p>
+      </div>
+    </details>
+
+    <details class="more" id="aboutDetails">
+      <summary><span id="aboutTitle">Details and log</span></summary>
+      <p class="about-lead" id="pageTitle">The system says 1. The shelf says 0.</p>
+      <p class="top-line" id="topLine">1/2" pipe. An empty bin becomes a Jira count request.</p>
+      <p class="subtitle" id="pageSub">Bin empty while stock shows 1? Reroute to the next exact fit and sync one Jira count request without auto writing off inventory.</p>
+      <p class="quote-alt" id="equivLine"></p>
+      <div class="examples" id="exampleChips" role="group" aria-label="Examples"></div>
+      <p class="parser-note" id="parserNote"></p>
+      <div class="assumptions" id="assumptionsBox"></div>
+      <section class="session-bar" id="sessionBar" aria-live="polite">
+        <span class="pill pill-info" id="assocPill">Associate #1</span>
+        <span class="pill pill-neutral" id="openReqPill">0 open count requests</span>
+        <span id="sessionMsg"></span>
+      </section>
+      <div class="tools">
+        <button type="button" class="btn btn-sm" id="refreshBtn">Refresh</button>
+        <button type="button" class="btn btn-sm" id="nextAssocBtn">Next Associate</button>
+        <button type="button" class="btn btn-sm" id="resetBtn">Reset View</button>
+      </div>
+      <div class="audit-log" id="auditLog"></div>
+      <p class="closing-sub" id="closingSub"></p>
+    </details>
+  </div>
+  </div>
+
+  <div id="inventoryView" class="inventory" hidden></div>
+</main>
+<script src="./app.js" defer></script>
+</body>
+</html>

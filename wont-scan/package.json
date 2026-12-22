@@ -1,0 +1,23 @@
+{
+  "name": "wont-scan",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@forge/api": "^8",
+    "@forge/bridge": "^7",
+    "@forge/kvs": "^2",
+    "@forge/resolver": "^2"
+  },
+  "description": "The same companies send boxes that won't scan, every day. Count them, tell them, and see if it stops.",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@forge/cli": "^16.0.0",
+    "@forge/manifest": "^13.9.1",
+    "ajv": "^8.20.0",
+    "yaml": "^2.9.1",
+    "@atlaskit/adf-schema": "^56.7.3"
+  }
+}
